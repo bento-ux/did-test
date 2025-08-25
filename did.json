@@ -1,0 +1,26 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/suites/jws-2020/v1"
+  ],
+  "id": "did:web:<domain-kamu>",
+  "verificationMethod": [
+    {
+      "id": "did:web:<domain-kamu>#owner",
+      "type": "JsonWebKey2020",
+      "controller": "did:web:github.com/bento-ux/did-test",
+      "publicKeyJwk": {
+        "kty": "EC",
+        "crv": "secp256k1",
+        "x": "zixRMjb7B/eANC4xIjmp5GxZzxeRXg/d2ly3cDVBSys=",
+        "y": "uySY5Eg3SyTs8M7qKlZ+Ps8OUUyzSVHysh2HcKEwExY="
+      }
+    }
+  ],
+  "authentication": [
+    "did:web:github.com/bento-ux/did-test#owner"
+  ],
+  "assertionMethod": [
+    "did:web:github.com/bento-ux/did-test#owner"
+  ]
+}
